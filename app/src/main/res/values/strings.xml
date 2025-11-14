@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">STSDH_7S22_252_LDAS_P2E2</string>
+    <string name="p1t1">Uso de spinner</string>
+    <string name="p1l1">Seleccione estado</string>
+</resources>
